@@ -8,7 +8,7 @@ we kwamen al snel op het idee om een platformer te maken waar je wordt aangevall
 
 ![scherm met eerste obstakels](https://cdn.discordapp.com/attachments/652099169560821771/654617284891115520/WhatsApp_Image_2019-12-05_at_11.40.411.jpeg)
 
-![gevecht met de eindbaas](https://cdn.discordapp.com/attachments/652099169560821771/654617288867315743/WhatsApp_Image_2019-12-05_at_11.40.41.jpeg)
+![gevecht met de eindbaas](https://cdn.discordapp.com/attachments/652099169560821771/654625680620781568/WhatsApp_Image_2019-12-05_at_11.40.41.jpeg)
 
 ## Naar de basisschool
 Toen wij dit idee allemaal goed vonden gingen we paper prototype maken om aan de basisschool kinderen te laten zien. Pascal en Kyler zijn naar de basisschool gegaan waar ze het prototype hebben laten zien. Op de basisschool hebben ze feedback gekregen over wat er nog toegevoegd kan worden en wat beter kan.
