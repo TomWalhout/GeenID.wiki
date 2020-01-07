@@ -1,3 +1,3 @@
 # Sprint 2
 
-Het is de derde week van het project en er moet nog veel gebeuren. Bugs moeten gefixed worden, levels moeten gemaakt worden en nog veel meer. 
+Het is de derde week van het project en er moet nog veel gebeuren. Bugs moeten gefixed worden, levels moeten gemaakt worden en nog veel meer. Deze week hebben we allemaal hard geprogrammeerd om de basis van de game af te hebben. Dit is ook gelukt, nu moeten we zorgen dat het spel een goede loop krijgt zodat het ook leuk is om te spelen. We hebben deze week de basis van de levels gemaakt en het selectie scherm van squary.
