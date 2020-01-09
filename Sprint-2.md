@@ -6,4 +6,4 @@ Onze prioriteit was om een goede basis te maken. Deze week hebben we dus weinig 
 
 
 Schema van collision detection:
-![Schema Collision](https://imgur.com/vVqqHkY)
+![Schema Collision](https://i.imgur.com/vVqqHkY.jpg)
