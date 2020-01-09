@@ -14,4 +14,4 @@ Ons verhaal moet een leuke en duidelijke verhaallijn hebben en dit wordt moeilij
 
 # Class diagram
 
-![Class Diagram](https://imgur.com/5hYAXOK)
+![Class Diagram](https://i.imgur.com/5hYAXOK)
