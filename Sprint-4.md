@@ -11,7 +11,3 @@ Ons verhaal moet een leuke en duidelijke verhaallijn hebben en dit wordt moeilij
 * Marlena zorgt ervoor dat we een homescreen, victoryscreen en defeatscreen hebben.
 * Kyler zorgt dat de documentatie in orde is en de enemy class verbeteren en afmaken.
 * Pascal verzorgt de documentatie en het laaste levelscreen.
-
-# Class diagram
-
-![Class Diagram](https://i.imgur.com/5hYAXOK.png)
